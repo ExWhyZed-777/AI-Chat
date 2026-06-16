@@ -2,7 +2,7 @@
 
 A production-ready AI chat application built with **React**, **Node.js**, **Express**, **WebSockets**, and **Google Gemini API**.
 
-![Tech Stack](https://img.shields.io/badge/React-18-blue) ![Node.js](https://img.shields.io/badge/Node.js-18+-green) ![Gemini](https://img.shields.io/badge/Gemini-1.5--Flash-orange) ![WebSocket](https://img.shields.io/badge/WebSocket-Live-purple)
+![Tech Stack](https://img.shields.io/badge/React-18-blue) ![Node.js](https://img.shields.io/badge/Node.js-18+-green) ![Gemini](https://img.shields.io/badge/Gemini-2.5--Flash-orange) ![WebSocket](https://img.shields.io/badge/WebSocket-Live-purple)
 
 ---
 
@@ -40,7 +40,7 @@ A production-ready AI chat application built with **React**, **Node.js**, **Expr
 
 1. Go to [https://aistudio.google.com/app/apikey](https://aistudio.google.com/app/apikey)
 2. Sign in with Google → Click **"Create API Key"**
-3. Copy the key (starts with `AIza...`)
+3. Copy the key (starts with `AQ....`)
 
 ### Step 2 — Set up the Backend
 
