@@ -27,7 +27,7 @@ A production-ready AI chat application built with **React**, **Node.js**, **Expr
 |-------|-----------|
 | Frontend | React 18, Vite, React-Markdown, Syntax Highlighter |
 | Backend | Node.js, Express.js, ES Modules |
-| AI | Google Gemini 1.5 Flash API |
+| AI | Google Gemini 2.5 Flash API |
 | Real-time | WebSockets (ws library), SSE Streaming |
 | Security | Helmet, CORS, express-rate-limit |
 | Styling | Pure CSS, CSS Variables, Mobile-first |
